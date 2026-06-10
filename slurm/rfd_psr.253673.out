@@ -1,0 +1,121 @@
+Host: n031.hpc
+CUDA available: True | device: NVIDIA RTX A4000
+===== synthetic data (pilot, 400 = 320/40/40) =====
+[train] 320 structures -> data/synth/train.json  label means [0.662 5.025 0.743 0.792]
+[val] 40 structures -> data/synth/val.json  label means [0.655 5.044 0.751 0.81 ]
+[test] 40 structures -> data/synth/test.json  label means [0.664 5.266 0.746 0.787]
+Done.
+===== TRAIN main (multi-head, enriched features) =====
+Device: cuda  Mode: main
+Label mean: [0.6615724 5.0250707 0.7430005 0.7916021]  std: [0.05129825 0.5871693  0.05353291 0.12069239]
+Model parameters: 648,130
+EPOCH 000  train=1.01047  val=0.80947  rmsd_ratio[pearson=0.176 mse=0.0030]  BEST=0.80947
+EPOCH 001  train=0.99617  val=0.80628  rmsd_ratio[pearson=0.176 mse=0.0029]  BEST=0.80628
+EPOCH 002  train=0.97977  val=0.83186  rmsd_ratio[pearson=0.147 mse=0.0029]  BEST=0.80628
+EPOCH 003  train=0.97679  val=0.79679  rmsd_ratio[pearson=0.156 mse=0.0029]  BEST=0.79679
+EPOCH 004  train=0.95218  val=0.83407  rmsd_ratio[pearson=0.121 mse=0.0030]  BEST=0.79679
+EPOCH 005  train=0.96082  val=0.80964  rmsd_ratio[pearson=0.151 mse=0.0029]  BEST=0.79679
+EPOCH 006  train=0.95732  val=0.80551  rmsd_ratio[pearson=0.147 mse=0.0030]  BEST=0.79679
+EPOCH 007  train=0.95100  val=0.81244  rmsd_ratio[pearson=0.138 mse=0.0030]  BEST=0.79679
+EPOCH 008  train=0.94774  val=0.80898  rmsd_ratio[pearson=0.132 mse=0.0030]  BEST=0.79679
+EPOCH 009  train=0.94101  val=0.81676  rmsd_ratio[pearson=0.141 mse=0.0031]  BEST=0.79679
+EPOCH 010  train=0.94923  val=0.82990  rmsd_ratio[pearson=0.114 mse=0.0030]  BEST=0.79679
+EPOCH 011  train=0.94673  val=0.81994  rmsd_ratio[pearson=0.101 mse=0.0030]  BEST=0.79679
+EPOCH 012  train=0.94719  val=0.82713  rmsd_ratio[pearson=0.095 mse=0.0030]  BEST=0.79679
+EPOCH 013  train=0.94141  val=0.82125  rmsd_ratio[pearson=0.106 mse=0.0031]  BEST=0.79679
+EPOCH 014  train=0.97115  val=0.81945  rmsd_ratio[pearson=0.096 mse=0.0030]  BEST=0.79679
+EPOCH 015  train=0.94684  val=0.81681  rmsd_ratio[pearson=0.059 mse=0.0031]  BEST=0.79679
+EPOCH 016  train=0.94679  val=0.81502  rmsd_ratio[pearson=0.150 mse=0.0030]  BEST=0.79679
+EPOCH 017  train=0.94925  val=0.82160  rmsd_ratio[pearson=0.115 mse=0.0030]  BEST=0.79679
+EPOCH 018  train=0.94321  val=0.82732  rmsd_ratio[pearson=0.093 mse=0.0031]  BEST=0.79679
+EPOCH 019  train=0.94473  val=0.82864  rmsd_ratio[pearson=0.077 mse=0.0031]  BEST=0.79679
+EPOCH 020  train=0.93526  val=0.81875  rmsd_ratio[pearson=0.107 mse=0.0031]  BEST=0.79679
+EPOCH 021  train=0.93782  val=0.82308  rmsd_ratio[pearson=0.070 mse=0.0031]  BEST=0.79679
+EPOCH 022  train=0.93753  val=0.82461  rmsd_ratio[pearson=0.083 mse=0.0031]  BEST=0.79679
+EPOCH 023  train=0.93607  val=0.82631  rmsd_ratio[pearson=0.079 mse=0.0031]  BEST=0.79679
+EPOCH 024  train=0.93688  val=0.83974  rmsd_ratio[pearson=0.053 mse=0.0031]  BEST=0.79679
+EPOCH 025  train=0.94244  val=0.82592  rmsd_ratio[pearson=0.070 mse=0.0031]  BEST=0.79679
+EPOCH 026  train=0.95935  val=0.84245  rmsd_ratio[pearson=0.067 mse=0.0030]  BEST=0.79679
+EPOCH 027  train=0.96405  val=0.81530  rmsd_ratio[pearson=0.096 mse=0.0030]  BEST=0.79679
+EPOCH 028  train=0.94255  val=0.81792  rmsd_ratio[pearson=0.091 mse=0.0031]  BEST=0.79679
+EPOCH 029  train=0.94299  val=0.82953  rmsd_ratio[pearson=0.083 mse=0.0031]  BEST=0.79679
+EPOCH 030  train=0.94130  val=0.82289  rmsd_ratio[pearson=0.102 mse=0.0031]  BEST=0.79679
+EPOCH 031  train=0.94632  val=0.83427  rmsd_ratio[pearson=0.103 mse=0.0031]  BEST=0.79679
+EPOCH 032  train=0.94310  val=0.81662  rmsd_ratio[pearson=0.054 mse=0.0031]  BEST=0.79679
+EPOCH 033  train=0.94223  val=0.82287  rmsd_ratio[pearson=0.095 mse=0.0031]  BEST=0.79679
+EPOCH 034  train=0.94083  val=0.82343  rmsd_ratio[pearson=0.091 mse=0.0030]  BEST=0.79679
+EPOCH 035  train=0.93540  val=0.83633  rmsd_ratio[pearson=0.051 mse=0.0031]  BEST=0.79679
+EPOCH 036  train=0.93676  val=0.81961  rmsd_ratio[pearson=0.069 mse=0.0031]  BEST=0.79679
+EPOCH 037  train=0.93461  val=0.82803  rmsd_ratio[pearson=0.084 mse=0.0031]  BEST=0.79679
+EPOCH 038  train=0.93126  val=0.83433  rmsd_ratio[pearson=0.076 mse=0.0032]  BEST=0.79679
+EPOCH 039  train=0.93122  val=0.84665  rmsd_ratio[pearson=0.071 mse=0.0032]  BEST=0.79679
+EPOCH 040  train=0.93282  val=0.82419  rmsd_ratio[pearson=0.040 mse=0.0031]  BEST=0.79679
+EPOCH 041  train=0.93110  val=0.85385  rmsd_ratio[pearson=0.123 mse=0.0032]  BEST=0.79679
+EPOCH 042  train=0.93446  val=0.82790  rmsd_ratio[pearson=0.089 mse=0.0031]  BEST=0.79679
+EPOCH 043  train=0.93072  val=0.83223  rmsd_ratio[pearson=0.043 mse=0.0031]  BEST=0.79679
+EPOCH 044  train=0.93627  val=0.84413  rmsd_ratio[pearson=0.089 mse=0.0031]  BEST=0.79679
+EPOCH 045  train=0.92543  val=0.84372  rmsd_ratio[pearson=0.059 mse=0.0032]  BEST=0.79679
+EPOCH 046  train=0.92316  val=0.84643  rmsd_ratio[pearson=0.098 mse=0.0032]  BEST=0.79679
+EPOCH 047  train=0.93558  val=0.82072  rmsd_ratio[pearson=0.081 mse=0.0031]  BEST=0.79679
+EPOCH 048  train=0.93089  val=0.83739  rmsd_ratio[pearson=0.058 mse=0.0031]  BEST=0.79679
+EPOCH 049  train=0.92976  val=0.83305  rmsd_ratio[pearson=0.060 mse=0.0031]  BEST=0.79679
+
+Best model: ./models//RFD_main_best.pt (val loss 0.79679)
+===== TRAIN baseline (single-score, plain features) =====
+Device: cuda  Mode: baseline
+Label mean: [0.7430006]  std: [0.05353291]
+Model parameters: 646,779
+EPOCH 000  train=1.00757  val=1.01148  rmsd_ratio[pearson=0.175 mse=0.0030]  BEST=1.01148
+EPOCH 001  train=0.94365  val=0.99473  rmsd_ratio[pearson=0.198 mse=0.0030]  BEST=0.99473
+EPOCH 002  train=0.88180  val=1.01994  rmsd_ratio[pearson=0.186 mse=0.0030]  BEST=0.99473
+EPOCH 003  train=0.90839  val=1.00211  rmsd_ratio[pearson=0.166 mse=0.0029]  BEST=0.99473
+EPOCH 004  train=0.93272  val=1.00492  rmsd_ratio[pearson=0.152 mse=0.0029]  BEST=0.99473
+EPOCH 005  train=0.88045  val=1.02082  rmsd_ratio[pearson=0.141 mse=0.0030]  BEST=0.99473
+EPOCH 006  train=0.88094  val=1.04356  rmsd_ratio[pearson=0.161 mse=0.0031]  BEST=0.99473
+EPOCH 007  train=0.91014  val=1.03536  rmsd_ratio[pearson=0.141 mse=0.0031]  BEST=0.99473
+EPOCH 008  train=0.89622  val=1.02251  rmsd_ratio[pearson=0.151 mse=0.0030]  BEST=0.99473
+EPOCH 009  train=0.89137  val=1.04217  rmsd_ratio[pearson=0.093 mse=0.0030]  BEST=0.99473
+EPOCH 010  train=0.87987  val=1.04020  rmsd_ratio[pearson=0.113 mse=0.0031]  BEST=0.99473
+EPOCH 011  train=0.88306  val=1.04340  rmsd_ratio[pearson=0.140 mse=0.0031]  BEST=0.99473
+EPOCH 012  train=0.89258  val=1.02647  rmsd_ratio[pearson=0.122 mse=0.0030]  BEST=0.99473
+EPOCH 013  train=0.87529  val=1.03263  rmsd_ratio[pearson=0.126 mse=0.0030]  BEST=0.99473
+EPOCH 014  train=0.87770  val=1.06095  rmsd_ratio[pearson=0.073 mse=0.0031]  BEST=0.99473
+EPOCH 015  train=0.87848  val=1.03587  rmsd_ratio[pearson=0.119 mse=0.0030]  BEST=0.99473
+EPOCH 016  train=0.86836  val=1.03194  rmsd_ratio[pearson=0.120 mse=0.0030]  BEST=0.99473
+EPOCH 017  train=0.88975  val=1.05006  rmsd_ratio[pearson=0.093 mse=0.0031]  BEST=0.99473
+EPOCH 018  train=0.86759  val=1.04357  rmsd_ratio[pearson=0.091 mse=0.0030]  BEST=0.99473
+EPOCH 019  train=0.86923  val=1.05166  rmsd_ratio[pearson=0.096 mse=0.0031]  BEST=0.99473
+EPOCH 020  train=0.87602  val=1.05683  rmsd_ratio[pearson=0.075 mse=0.0031]  BEST=0.99473
+EPOCH 021  train=0.85985  val=1.06287  rmsd_ratio[pearson=0.115 mse=0.0031]  BEST=0.99473
+EPOCH 022  train=0.86085  val=1.08048  rmsd_ratio[pearson=0.056 mse=0.0031]  BEST=0.99473
+EPOCH 023  train=0.85738  val=1.05735  rmsd_ratio[pearson=0.100 mse=0.0031]  BEST=0.99473
+EPOCH 024  train=0.89046  val=1.08257  rmsd_ratio[pearson=0.002 mse=0.0032]  BEST=0.99473
+EPOCH 025  train=0.89758  val=1.09969  rmsd_ratio[pearson=0.144 mse=0.0033]  BEST=0.99473
+EPOCH 026  train=0.86263  val=1.06421  rmsd_ratio[pearson=0.041 mse=0.0031]  BEST=0.99473
+EPOCH 027  train=0.86591  val=1.05709  rmsd_ratio[pearson=0.069 mse=0.0031]  BEST=0.99473
+EPOCH 028  train=0.86838  val=1.06184  rmsd_ratio[pearson=0.092 mse=0.0031]  BEST=0.99473
+EPOCH 029  train=0.85405  val=1.07101  rmsd_ratio[pearson=0.068 mse=0.0031]  BEST=0.99473
+EPOCH 030  train=0.87802  val=1.08739  rmsd_ratio[pearson=0.085 mse=0.0032]  BEST=0.99473
+EPOCH 031  train=0.84558  val=1.07519  rmsd_ratio[pearson=0.093 mse=0.0031]  BEST=0.99473
+EPOCH 032  train=0.85285  val=1.08191  rmsd_ratio[pearson=0.088 mse=0.0032]  BEST=0.99473
+EPOCH 033  train=0.86872  val=1.05015  rmsd_ratio[pearson=0.073 mse=0.0031]  BEST=0.99473
+EPOCH 034  train=0.84811  val=1.13114  rmsd_ratio[pearson=0.087 mse=0.0034]  BEST=0.99473
+EPOCH 035  train=0.85939  val=1.08828  rmsd_ratio[pearson=0.060 mse=0.0032]  BEST=0.99473
+EPOCH 036  train=0.84009  val=1.05468  rmsd_ratio[pearson=0.065 mse=0.0031]  BEST=0.99473
+EPOCH 037  train=0.89404  val=1.05292  rmsd_ratio[pearson=0.089 mse=0.0031]  BEST=0.99473
+EPOCH 038  train=0.86280  val=1.12739  rmsd_ratio[pearson=0.071 mse=0.0034]  BEST=0.99473
+EPOCH 039  train=0.85357  val=1.07711  rmsd_ratio[pearson=0.064 mse=0.0032]  BEST=0.99473
+EPOCH 040  train=0.84434  val=1.06406  rmsd_ratio[pearson=0.097 mse=0.0031]  BEST=0.99473
+EPOCH 041  train=0.87626  val=1.11077  rmsd_ratio[pearson=0.100 mse=0.0033]  BEST=0.99473
+EPOCH 042  train=0.84747  val=1.08555  rmsd_ratio[pearson=0.094 mse=0.0032]  BEST=0.99473
+EPOCH 043  train=0.83510  val=1.08226  rmsd_ratio[pearson=0.090 mse=0.0032]  BEST=0.99473
+EPOCH 044  train=0.92249  val=1.09219  rmsd_ratio[pearson=0.038 mse=0.0032]  BEST=0.99473
+EPOCH 045  train=0.86831  val=1.05072  rmsd_ratio[pearson=0.091 mse=0.0031]  BEST=0.99473
+EPOCH 046  train=0.84001  val=1.06597  rmsd_ratio[pearson=0.108 mse=0.0031]  BEST=0.99473
+EPOCH 047  train=0.83729  val=1.08961  rmsd_ratio[pearson=0.101 mse=0.0032]  BEST=0.99473
+EPOCH 048  train=0.83447  val=1.12104  rmsd_ratio[pearson=0.087 mse=0.0033]  BEST=0.99473
+EPOCH 049  train=0.85403  val=1.12343  rmsd_ratio[pearson=0.098 mse=0.0033]  BEST=0.99473
+
+Best model: ./models//RFD_baseline_best.pt (val loss 0.99473)
+===== TEST main =====
+Device: cuda  Mode: main

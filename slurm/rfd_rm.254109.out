@@ -1,0 +1,22 @@
+CUDA: True NVIDIA RTX A5000
+===== K-fold CV: rich_multi =====
+Device: cuda  tag: rich_multi  features: rich  heads: multi  node_in: (13, 3)  edge_in: (33, 1)  out_dim: 5
+K-fold CV: tag=rich_multi  n=94  families=29  folds=5
+[fold 1/5] n_test=19  rmsd_ratio pearson=0.868 mse=0.0866
+[fold 2/5] n_test=19  rmsd_ratio pearson=0.016 mse=0.0775
+[fold 3/5] n_test=19  rmsd_ratio pearson=0.787 mse=0.0873
+[fold 4/5] n_test=19  rmsd_ratio pearson=0.560 mse=0.0864
+[fold 5/5] n_test=18  rmsd_ratio pearson=0.506 mse=0.0811
+
+=== Out-of-fold (pooled) metrics ===
+plddt_ratio  | MSE 0.0389 | Pearson 0.8973 | Spearman 0.7513
+plddt_std    | MSE 3.4376 | Pearson 0.6579 | Spearman 0.5846
+rmsd_ratio   | MSE 0.0838 | Pearson 0.6928 | Spearman 0.6907  <-- designability metric
+rmsd_std     | MSE 4.7188 | Pearson 0.1625 | Spearman 0.1381
+min_rmsd     | MSE 4.8695 | Pearson 0.8042 | Spearman 0.6845
+per-fold rmsd_ratio Pearson: 0.548 ± 0.298
+
+Saved OOF predictions -> ./models/kfold_oof_rich_multi.npz
+===== OOF scatter =====
+Saved models/kfold_rich_multi/pred_vs_true.png
+===== DONE rich_multi =====

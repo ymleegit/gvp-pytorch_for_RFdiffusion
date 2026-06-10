@@ -1,0 +1,50 @@
+{
+  "tag": "synthv2_rich_single",
+  "features": "rich",
+  "heads": "single",
+  "folds": 5,
+  "oof": {
+    "rmsd_ratio": {
+      "mse": 0.014121286571025848,
+      "pearson": 0.3294723927974701,
+      "spearman": 0.27051658228238296
+    }
+  },
+  "per_fold": [
+    {
+      "rmsd_ratio": {
+        "mse": 0.0108856912702322,
+        "pearson": 0.5139198303222656,
+        "spearman": 0.4736609039891606
+      }
+    },
+    {
+      "rmsd_ratio": {
+        "mse": 0.013024787418544292,
+        "pearson": 0.4729200303554535,
+        "spearman": 0.46368483076923644
+      }
+    },
+    {
+      "rmsd_ratio": {
+        "mse": 0.016468966379761696,
+        "pearson": NaN,
+        "spearman": NaN
+      }
+    },
+    {
+      "rmsd_ratio": {
+        "mse": 0.012302558869123459,
+        "pearson": 0.3952751159667969,
+        "spearman": 0.3793228380620735
+      }
+    },
+    {
+      "rmsd_ratio": {
+        "mse": 0.017924422398209572,
+        "pearson": NaN,
+        "spearman": NaN
+      }
+    }
+  ]
+}

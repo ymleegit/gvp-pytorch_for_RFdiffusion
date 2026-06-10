@@ -1,0 +1,18 @@
+CUDA: True NVIDIA RTX A5000
+===== K-fold CV: synthv2_plain_single  (data=data/synth_v2/all.json) =====
+Device: cuda  tag: synthv2_plain_single  features: plain  heads: single  node_in: (6, 3)  edge_in: (32, 1)  out_dim: 1
+K-fold CV: tag=synthv2_plain_single  n=1100  families=1100  folds=5
+[fold 1/5] n_test=220  rmsd_ratio pearson=0.508 mse=0.0110
+[fold 2/5] n_test=220  rmsd_ratio pearson=0.486 mse=0.0112
+[fold 3/5] n_test=220  rmsd_ratio pearson=0.485 mse=0.0128
+[fold 4/5] n_test=220  rmsd_ratio pearson=nan mse=0.0145
+[fold 5/5] n_test=220  rmsd_ratio pearson=0.440 mse=0.0155
+
+=== Out-of-fold (pooled) metrics ===
+rmsd_ratio   | MSE 0.0130 | Pearson 0.4145 | Spearman 0.3937  <-- designability metric
+per-fold rmsd_ratio Pearson: nan ± nan
+
+Saved OOF predictions -> ./models/kfold_oof_synthv2_plain_single.npz
+===== OOF scatter =====
+Saved models/kfold_synthv2_plain_single/pred_vs_true.png
+===== DONE synthv2_plain_single =====

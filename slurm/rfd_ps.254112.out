@@ -1,0 +1,18 @@
+CUDA: True NVIDIA RTX A5000
+===== K-fold CV: plain_single =====
+Device: cuda  tag: plain_single  features: plain  heads: single  node_in: (6, 3)  edge_in: (32, 1)  out_dim: 1
+K-fold CV: tag=plain_single  n=94  families=29  folds=5
+[fold 1/5] n_test=19  rmsd_ratio pearson=0.823 mse=0.0747
+[fold 2/5] n_test=19  rmsd_ratio pearson=0.077 mse=0.1044
+[fold 3/5] n_test=19  rmsd_ratio pearson=0.790 mse=0.0659
+[fold 4/5] n_test=19  rmsd_ratio pearson=0.560 mse=0.1136
+[fold 5/5] n_test=18  rmsd_ratio pearson=0.335 mse=0.0935
+
+=== Out-of-fold (pooled) metrics ===
+rmsd_ratio   | MSE 0.0904 | Pearson 0.6768 | Spearman 0.6259  <-- designability metric
+per-fold rmsd_ratio Pearson: 0.517 ± 0.282
+
+Saved OOF predictions -> ./models/kfold_oof_plain_single.npz
+===== OOF scatter =====
+Saved models/kfold_plain_single/pred_vs_true.png
+===== DONE plain_single =====

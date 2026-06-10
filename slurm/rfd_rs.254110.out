@@ -1,0 +1,18 @@
+CUDA: True NVIDIA RTX A5000
+===== K-fold CV: rich_single =====
+Device: cuda  tag: rich_single  features: rich  heads: single  node_in: (13, 3)  edge_in: (33, 1)  out_dim: 1
+K-fold CV: tag=rich_single  n=94  families=29  folds=5
+[fold 1/5] n_test=19  rmsd_ratio pearson=0.536 mse=0.0903
+[fold 2/5] n_test=19  rmsd_ratio pearson=0.070 mse=0.1191
+[fold 3/5] n_test=19  rmsd_ratio pearson=0.703 mse=0.0914
+[fold 4/5] n_test=19  rmsd_ratio pearson=0.558 mse=0.0747
+[fold 5/5] n_test=18  rmsd_ratio pearson=0.259 mse=0.0718
+
+=== Out-of-fold (pooled) metrics ===
+rmsd_ratio   | MSE 0.0896 | Pearson 0.6673 | Spearman 0.6767  <-- designability metric
+per-fold rmsd_ratio Pearson: 0.425 ± 0.228
+
+Saved OOF predictions -> ./models/kfold_oof_rich_single.npz
+===== OOF scatter =====
+Saved models/kfold_rich_single/pred_vs_true.png
+===== DONE rich_single =====

@@ -1,0 +1,34 @@
+# ===== Large external/raw data (not part of this research repo) =====
+# ATOM3D LMDB (casp5_to_13/data.mdb, ~8GB)
+raw/
+# CATH 4.2 datasets (fetch via data/getCATH.sh)
+data/chain_set.jsonl
+data/chain_set_ts50.jsonl
+
+# ===== Checkpoints not needed for this research =====
+# CATH-CPD warm-up checkpoints (~360MB)
+models/cpd_cath/
+# throwaway early CPU-test checkpoints
+models/old_pilot_failed/
+
+# ===== Reproducible train/val/test splits (regenerate with data/split_rfd.py --seed 0) =====
+# byte-identical to a fresh split of the canonical files, so not tracked
+data/synth_v2_split/
+data/rfd_split/
+
+# ===== Old bloated git history (kept locally as a backup, never push) =====
+.git_backup_old/
+
+# ===== Python caches / build artifacts =====
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== Editor / OS =====
+.vscode/
+.DS_Store
+
+# NOTE: real input data (data/rfd_*labeled*.json, data/rfd_split),
+# synthetic data (data/synth*, data/synth_v2*), and this research's result dirs
+# (models/real_exp*, models/synth*_exp*, models/synth_pilot) are intentionally TRACKED.
